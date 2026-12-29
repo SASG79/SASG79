@@ -1,16 +1,15 @@
-## Hi there 👋
+<div dir="rtl">
 
-<!--
-**SASG79/SASG79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# أهلاً، أنا SASA DEV 👋
 
-Here are some ideas to get you started:
+مطوّر من السعودية، أبني أدوات ومواقع عربية بسيطة ومفيدة.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📺 أبرز مشاريعي: [SASTV](https://github.com/SASG79/SASTV)
+واجهة عربية مجانية لـ Android TV و Google TV:
+- 🕌 الأذان فوق التطبيقات
+- 📖 القرآن بأكثر من 100 قارئ
+- 📿 الأذكار
+- 🌆 خلفية حيّة للرياض وجدة حسب الوقت والطقس
+- 🎮 ألعاب عائلية بالجوال
+
+</div>
